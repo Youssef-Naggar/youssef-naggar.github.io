@@ -1,0 +1,485 @@
+<!DOCTYPE html>
+<html lang="en" dir="ltr" class="dark-mode">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title data-i18n="doc_title">PulseFit Elite Online Coaching | 90-Day Physique Transformation</title>
+    <meta name="description" content="Science-backed 1-on-1 online fitness and nutrition coaching engineered for busy professionals.">
+    <meta name="theme-color" content="#0b0f19">
+
+    <!-- Preload Critical LCP Hero Image -->
+    <link rel="preload" as="image" href="assets/images/hero-coach.webp" type="image/webp" fetchpriority="high">
+
+    <!-- Stylesheet -->
+    <link rel="stylesheet" href="style.css">
+</head>
+<body class="dark-mode">
+
+    <!-- INLINED SVG SPRITE (Ensures 100% visibility locally over file:// and online with 0 CORS delays) -->
+    <svg xmlns="http://www.w3.org/2000/svg" style="display: none;">
+        <symbol id="icon-bolt" viewBox="0 0 24 24">
+            <path d="M11 21h-1l1-7H7.5c-.58 0-.57-.32-.38-.66.19-.34.05-.08.07-.12C8.48 10.94 10.42 7.54 13 3h1l-1 7h3.5c.49 0 .56.33.47.51l-.07.15C12.9 17.55 11 21 11 21z"/>
+        </symbol>
+        <symbol id="icon-dumbbell" viewBox="0 0 24 24">
+            <path d="M6 5v14c0 1.1-.9 2-2 2s-2-.9-2-2V5c0-1.1.9-2 2-2s2 .9 2 2zm16 0v14c0 1.1-.9 2-2 2s-2-.9-2-2V5c0-1.1.9-2 2-2s2 .9 2 2zM9 11h6v2H9v-2zm-1-4h2v10H8V7zm8 0h2v10h-2V7z"/>
+        </symbol>
+        <symbol id="icon-nutrition" viewBox="0 0 24 24">
+            <path d="M18.06 22.99h1.66c.84 0 1.53-.64 1.63-1.46L23 5.05h-5V1h-1.97v4.05h-4.97l.3 2.34c1.71.47 3.31 1.32 4.27 2.26 1.44 1.42 2.43 2.89 2.43 5.29v8.05zM1 21.99V21h15.03v.99c0 .55-.45 1-1 1H2c-.55 0-1-.45-1-1zm15.03-7c0-8-15.03-8-15.03 0h15.03zM1.02 17h15v2h-15v-2z"/>
+        </symbol>
+        <symbol id="icon-trophy" viewBox="0 0 24 24">
+            <path d="M19 5h-2V3H7v2H5c-1.1 0-2 .9-2 2v1c0 2.55 1.92 4.63 4.39 4.94A5.01 5.01 0 0011 15.9V19H7v2h10v-2h-4v-3.1a5.01 5.01 0 003.61-2.96C19.08 12.63 21 10.55 21 8V7c0-1.1-.9-2-2-2zM5 8V7h2v3.82C5.84 10.4 5 9.3 5 8zm14 0c0 1.3-.84 2.4-2 2.82V7h2v1z"/>
+        </symbol>
+        <symbol id="icon-check" viewBox="0 0 24 24">
+            <path d="M9 16.17L4.83 12l-1.42 1.41L9 19 21 7l-1.41-1.41z"/>
+        </symbol>
+        <symbol id="icon-whatsapp" viewBox="0 0 24 24">
+            <path d="M12.04 2C6.58 2 2.13 6.45 2.13 11.91c0 1.75.46 3.45 1.32 4.95L2.05 22l5.25-1.38c1.45.79 3.08 1.21 4.74 1.21 5.46 0 9.91-4.45 9.91-9.91 0-2.65-1.03-5.14-2.9-7.01A9.816 9.816 0 0012.04 2m.01 1.67c2.2 0 4.26.86 5.82 2.42a8.225 8.225 0 012.41 5.83c0 4.54-3.7 8.24-8.24 8.24-1.48 0-2.93-.4-4.2-1.15l-.3-.18-3.12.82.83-3.04-.2-.31a8.196 8.196 0 01-1.26-4.38c0-4.54 3.7-8.24 8.24-8.24m4.52 11.45c-.25-.13-1.47-.72-1.7-.81-.23-.08-.39-.13-.56.13-.17.25-.64.81-.79.97-.14.17-.29.19-.54.06-.25-.13-1.06-.39-2.03-1.25-.75-.67-1.26-1.5-1.41-1.75-.15-.25-.02-.39.11-.51.11-.11.25-.29.37-.44.12-.14.17-.25.25-.42.08-.17.04-.31-.02-.44-.06-.13-.56-1.34-.76-1.84-.2-.49-.4-.42-.56-.43h-.48c-.17 0-.44.06-.67.31-.23.25-.88.86-.88 2.1 0 1.24.9 2.44 1.03 2.61.12.17 1.77 2.7 4.29 3.79.6.26 1.07.41 1.44.53.6.19 1.15.16 1.58.1.48-.07 1.47-.6 1.68-1.18.21-.58.21-1.07.15-1.18-.06-.11-.23-.17-.48-.29z"/>
+        </symbol>
+        <symbol id="icon-star" viewBox="0 0 24 24">
+            <path d="M12 17.27L18.18 21l-1.64-7.03L22 9.24l-7.19-.61L12 2 9.19 8.63 2 9.24l5.46 4.73L5.82 21z"/>
+        </symbol>
+        <symbol id="icon-shield" viewBox="0 0 24 24">
+            <path d="M12 1L3 5v6c0 5.55 3.84 10.74 9 12 5.16-1.26 9-6.45 9-12V5l-9-4zm-2 16l-4-4 1.41-1.41L10 14.17l6.59-6.59L18 9l-8 8z"/>
+        </symbol>
+        <symbol id="icon-arrow-right" viewBox="0 0 24 24">
+            <path d="M12 4l-1.41 1.41L16.17 11H4v2h12.17l-5.58 5.59L12 20l8-8z"/>
+        </symbol>
+        <symbol id="icon-video" viewBox="0 0 24 24">
+            <path d="M17 10.5V7c0-.55-.45-1-1-1H4c-.55 0-1 .45-1 1v10c0 .55.45 1 1 1h12c.55 0 1-.45 1-1v-3.5l4 4v-11l-4 4z"/>
+        </symbol>
+        <symbol id="icon-menu" viewBox="0 0 24 24">
+            <path d="M3 18h18v-2H3v2zm0-5h18v-2H3v2zm0-7v2h18V6H3z"/>
+        </symbol>
+        <symbol id="icon-close" viewBox="0 0 24 24">
+            <path d="M19 6.41L17.59 5 12 10.59 6.41 5 5 6.41 10.59 12 5 17.59 6.41 19 12 13.41 17.59 19 19 17.59 13.41 12z"/>
+        </symbol>
+        <symbol id="icon-sun" viewBox="0 0 24 24">
+            <path d="M12 7c-2.76 0-5 2.24-5 5s2.24 5 5 5 5-2.24 5-5-2.24-5-5-5zM2 13h2c.55 0 1-.45 1-1s-.45-1-1-1H2c-.55 0-1 .45-1 1s.45 1 1 1zm18 0h2c.55 0 1-.45 1-1s-.45-1-1-1h-2c-.55 0-1 .45-1 1s.45 1 1 1zM11 2v2c0 .55.45 1 1 1s1-.45 1-1V2c0-.55-.45-1-1-1s-1 .45-1 1zm0 18v2c0 .55.45 1 1 1s1-.45 1-1v-2c0-.55-.45-1-1-1s-1 .45-1 1zm-6.08-14.5c-.39-.39-1.02-.39-1.41 0-.39.39-.39 1.02 0 1.41l1.41 1.41c.39.39 1.02.39 1.41 0 .39-.39.39-1.02 0-1.41L4.92 5.5zm12.73 12.73c-.39-.39-1.02-.39-1.41 0-.39.39-.39 1.02 0 1.41l1.41 1.41c.39.39 1.02.39 1.41 0 .39-.39.39-1.02 0-1.41l-1.41-1.41zM5.5 19.08c.39.39 1.02.39 1.41 0 .39-.39.39-1.02 0-1.41l-1.41-1.41c-.39-.39-1.02-.39-1.41 0-.39.39-.39 1.02 0 1.41l1.41 1.41zm12.73-12.73c.39.39 1.02.39 1.41 0 .39-.39.39-1.02 0-1.41l-1.41-1.41c-.39-.39-1.02-.39-1.41 0-.39.39-.39 1.02 0 1.41l1.41 1.41z"/>
+        </symbol>
+        <symbol id="icon-moon" viewBox="0 0 24 24">
+            <path d="M12.3 2a10 10 0 00-1.9 19.8 10 10 0 0011.6-11.6A10.02 10.02 0 0112.3 2z"/>
+        </symbol>
+        <symbol id="icon-globe" viewBox="0 0 24 24">
+            <path d="M12 2C6.48 2 2 6.48 2 12s4.48 10 10 10 10-4.48 10-10S17.52 2 12 2zm-1 17.93c-3.95-.49-7-3.85-7-7.93 0-.62.08-1.21.21-1.79L9 15v1c0 1.1.9 2 2 2v1.93zm6.9-2.54c-.26-.81-1-1.39-1.9-1.39h-1v-3c0-.55-.45-1-1-1H8v-2h2c.55 0 1-.45 1-1V7h2c1.1 0 2-.9 2-2v-.41c2.93 1.19 5 4.06 5 7.41 0 2.08-.8 3.97-2.1 5.39z"/>
+        </symbol>
+    </svg>
+
+    <!-- Header Navigation -->
+    <header class="site-header">
+        <div class="container header-container">
+            <a href="#hero" class="brand-logo" aria-label="PulseFit Coaching Homepage">
+                <div class="logo-icon">
+                    <svg class="svg-icon" aria-hidden="true"><use href="#icon-bolt"></use></svg>
+                </div>
+                <div class="logo-text">
+                    <span class="logo-title">PULSEFIT</span>
+                    <span class="logo-tag" data-i18n="nav.logo_tag">Elite Performance Coaching</span>
+                </div>
+            </a>
+
+            <nav class="nav-menu" id="navMenu">
+                <a href="#about" class="nav-link" data-i18n="nav.coach">Coach Bio</a>
+                <a href="#program" class="nav-link" data-i18n="nav.methodology">Methodology</a>
+                <a href="#results" class="nav-link" data-i18n="nav.results">Transformations</a>
+                <a href="#apply" class="btn btn-primary nav-cta" data-i18n="nav.cta">Apply for Coaching</a>
+            </nav>
+
+            <!-- Control Actions: Theme Toggle & Language Switcher -->
+            <div class="header-controls">
+                <button class="control-btn" id="langToggle" aria-label="Toggle language">
+                    <svg class="svg-icon" aria-hidden="true"><use href="#icon-globe"></use></svg>
+                    <span class="control-label" id="langLabel">عربي</span>
+                </button>
+                <button class="control-btn" id="themeToggle" aria-label="Toggle dark/light mode">
+                    <svg class="svg-icon" aria-hidden="true"><use id="themeIcon" href="#icon-sun"></use></svg>
+                </button>
+                <button class="mobile-toggle" id="menuToggle" aria-label="Toggle navigation menu">
+                    <svg class="svg-icon" aria-hidden="true"><use href="#icon-menu"></use></svg>
+                </button>
+            </div>
+        </div>
+    </header>
+
+    <main>
+        <!-- SECTION 1: HERO -->
+        <section class="hero-section" id="hero">
+            <div class="container hero-grid">
+                <div class="hero-content">
+                    <div class="spot-pill">
+                        <span class="pulse-dot"></span>
+                        <span data-i18n="hero.spots">Only 4 Private Coaching Spots Open This Month</span>
+                    </div>
+
+                    <h1 class="hero-title" data-i18n="hero.title">Transform Your Physique & Energy in 90 Days.</h1>
+                    <p class="hero-desc" data-i18n="hero.desc">
+                        Stop guessing in the gym and running on starvation diets. Get a science-backed, personalized training & nutrition blueprint engineered specifically for busy careers and sustained results.
+                    </p>
+
+                    <div class="hero-actions">
+                        <a href="#apply" class="btn btn-primary btn-lg">
+                            <svg class="svg-icon" aria-hidden="true"><use href="#icon-bolt"></use></svg>
+                            <span data-i18n="hero.btn_apply">Apply for 1-on-1 Coaching</span>
+                        </a>
+                        <a href="https://wa.me/1234567890" target="_blank" rel="noopener" class="btn btn-whatsapp btn-lg">
+                            <svg class="svg-icon" aria-hidden="true"><use href="#icon-whatsapp"></use></svg>
+                            <span data-i18n="hero.btn_wa">Direct WhatsApp Chat</span>
+                        </a>
+                    </div>
+
+                    <div class="hero-stats-row">
+                        <div class="stat-item">
+                            <strong data-i18n="hero.stat1_num">500+</strong>
+                            <span data-i18n="hero.stat1_text">Lives Transformed</span>
+                        </div>
+                        <div class="stat-divider"></div>
+                        <div class="stat-item">
+                            <strong data-i18n="hero.stat2_num">98%</strong>
+                            <span data-i18n="hero.stat2_text">Goal Success Rate</span>
+                        </div>
+                        <div class="stat-divider"></div>
+                        <div class="stat-item">
+                            <strong data-i18n="hero.stat3_num">4.95/5</strong>
+                            <span data-i18n="hero.stat3_text">Client Rating</span>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="hero-media">
+                    <div class="coach-hero-frame">
+                        <!-- Critical LCP Hero Image (Male Coach): Exact intrinsic dimensions, high fetchpriority, decoding sync -->
+                        <img src="assets/images/hero-coach.webp" 
+                             alt="Male fitness coach Alex Rivera demonstrating strength training" 
+                             width="540" 
+                             height="480" 
+                             fetchpriority="high" 
+                             decoding="sync" 
+                             class="hero-img">
+                        <div class="floating-coach-tag">
+                            <div class="coach-tag-icon">
+                                <svg class="svg-icon" aria-hidden="true"><use href="#icon-trophy"></use></svg>
+                            </div>
+                            <div>
+                                <strong data-i18n="hero.coach_name">Alex Rivera, CSCS</strong>
+                                <span data-i18n="hero.coach_title">Master Strength & Nutrition Specialist</span>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- SECTION 2: ABOUT COACH -->
+        <section class="about-section" id="about">
+            <div class="container about-grid">
+                <div class="about-media">
+                    <div class="about-frame">
+                        <!-- Male Coach portrait -->
+                        <img src="assets/images/coach-about.webp" 
+                             alt="Coach Alex Rivera portrait and training session" 
+                             width="450" 
+                             height="450" 
+                             loading="lazy" 
+                             decoding="async" 
+                             class="rounded-img">
+                    </div>
+                </div>
+
+                <div class="about-content">
+                    <span class="section-tag" data-i18n="about.tag">Meet Your Coach</span>
+                    <h2 class="section-title" data-i18n="about.title">Built on Real Science, Not Fitness Fads</h2>
+                    <p class="section-desc" data-i18n="about.desc">
+                        After 10+ years in competitive athletics and coaching over 500 entrepreneurs, engineers, and executives, I built PulseFit around a fundamental truth: <strong>the best fitness plan is the one that fits your life seamlessly.</strong>
+                    </p>
+
+                    <div class="credential-grid">
+                        <div class="cred-item">
+                            <svg class="svg-icon cred-icon"><use href="#icon-check"></use></svg>
+                            <span data-i18n="about.cred1">NSCA Certified Strength & Conditioning Specialist (CSCS)</span>
+                        </div>
+                        <div class="cred-item">
+                            <svg class="svg-icon cred-icon"><use href="#icon-check"></use></svg>
+                            <span data-i18n="about.cred2">Precision Nutrition Level 2 Master Sports Dietitian</span>
+                        </div>
+                        <div class="cred-item">
+                            <svg class="svg-icon cred-icon"><use href="#icon-check"></use></svg>
+                            <span data-i18n="about.cred3">Zero restrictive meal plans - 100% flexible lifestyle macros</span>
+                        </div>
+                        <div class="cred-item">
+                            <svg class="svg-icon cred-icon"><use href="#icon-check"></use></svg>
+                            <span data-i18n="about.cred4">Weekly video biofeedback audits & technique corrections</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- SECTION 3: METHODOLOGY / COACHING PILLARS -->
+        <section class="program-section" id="program">
+            <div class="container">
+                <div class="section-header text-center">
+                    <span class="section-tag" data-i18n="method.tag">The 3 Pillars of Success</span>
+                    <h2 class="section-title" data-i18n="method.title">What 1-on-1 Coaching Actually Looks Like</h2>
+                    <p class="section-desc" data-i18n="method.desc">Every client receives an individualized roadmap designed around their schedule, gym access, and metabolic baseline.</p>
+                </div>
+
+                <div class="program-grid">
+                    <div class="program-card">
+                        <div class="card-icon">
+                            <svg class="svg-icon"><use href="#icon-dumbbell"></use></svg>
+                        </div>
+                        <h3 data-i18n="method.card1_title">1. Custom Training Programming</h3>
+                        <p data-i18n="method.card1_desc">Periodized workout schedules delivered via our private mobile app. Video demonstrations for every movement, rep ranges, and auto-regulated progressive overload.</p>
+                        <ul class="card-bullets">
+                            <li data-i18n="method.card1_b1">Commercial gym or home workout options</li>
+                            <li data-i18n="method.card1_b2">Form review on your lift videos within 24h</li>
+                            <li data-i18n="method.card1_b3">Prevents plateaus and protects joints</li>
+                        </ul>
+                    </div>
+
+                    <div class="program-card highlight">
+                        <div class="card-badge" data-i18n="method.badge">Key Differentiator</div>
+                        <div class="card-icon">
+                            <svg class="svg-icon"><use href="#icon-nutrition"></use></svg>
+                        </div>
+                        <h3 data-i18n="method.card2_title">2. Flexible Nutrition Coaching</h3>
+                        <p data-i18n="method.card2_desc">No generic chicken-and-broccoli diets. We calculate your exact calorie and macronutrient targets so you can eat meals you love, travel, and dine out with friends while burning body fat.</p>
+                        <ul class="card-bullets">
+                            <li data-i18n="method.card2_b1">Custom grocery lists & restaurant guides</li>
+                            <li data-i18n="method.card2_b2">Targeted macro adjustments every 7 days</li>
+                            <li data-i18n="method.card2_b3">Metabolic recovery and reverse dieting</li>
+                        </ul>
+                    </div>
+
+                    <div class="program-card">
+                        <div class="card-icon">
+                            <svg class="svg-icon"><use href="#icon-video"></use></svg>
+                        </div>
+                        <h3 data-i18n="method.card3_title">3. Elite Accountability & Support</h3>
+                        <p data-i18n="method.card3_desc">The secret to 90-day transformations isn't motivation-it's consistent accountability. Direct private WhatsApp access to Coach Alex Rivera for quick answers whenever you need them.</p>
+                        <ul class="card-bullets">
+                            <li data-i18n="method.card3_b1">Weekly 15-minute 1-on-1 video deep dives</li>
+                            <li data-i18n="method.card3_b2">Daily check-ins & habit tracking</li>
+                            <li data-i18n="method.card3_b3">Mental resilience and mindset mentoring</li>
+                        </ul>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- SECTION 4: TRANSFORMATIONS & TESTIMONIALS -->
+        <section class="results-section" id="results">
+            <div class="container">
+                <div class="section-header text-center">
+                    <span class="section-tag" data-i18n="results.tag">Proven Results</span>
+                    <h2 class="section-title" data-i18n="results.title">Real Clients. Real Transformations.</h2>
+                    <p class="section-desc" data-i18n="results.desc">No filters, no unrealistic crash diets. Verified results from everyday busy professionals.</p>
+                </div>
+
+                <div class="transform-grid">
+                    <div class="transform-card">
+                        <div class="transform-img-box">
+                            <img src="assets/images/transform-1.webp" 
+                                 alt="Client fitness transformation before and after 12 weeks" 
+                                 width="400" 
+                                 height="320" 
+                                 loading="lazy" 
+                                 decoding="async" 
+                                 class="result-img">
+                            <div class="result-badge" data-i18n="results.c1_badge">-14 kg Fat Lost | 12 Weeks</div>
+                        </div>
+                        <div class="transform-body">
+                            <div class="client-meta">
+                                <h4 data-i18n="results.c1_name">Michael B. (35, Software Architect)</h4>
+                                <div class="rating-stars">
+                                    <svg class="svg-icon star"><use href="#icon-star"></use></svg>
+                                    <svg class="svg-icon star"><use href="#icon-star"></use></svg>
+                                    <svg class="svg-icon star"><use href="#icon-star"></use></svg>
+                                    <svg class="svg-icon star"><use href="#icon-star"></use></svg>
+                                    <svg class="svg-icon star"><use href="#icon-star"></use></svg>
+                                </div>
+                            </div>
+                            <p class="client-quote" data-i18n="results.c1_quote">"Working 60 hours a week, I thought I didn't have time. Alex gave me 45-minute efficient sessions and flexible macros. My waist dropped from 38 to 32 inches and my energy levels doubled."</p>
+                        </div>
+                    </div>
+
+                    <div class="transform-card">
+                        <div class="transform-img-box">
+                            <img src="assets/images/transform-2.webp" 
+                                 alt="Client muscle building and recomposition transformation" 
+                                 width="400" 
+                                 height="320" 
+                                 loading="lazy" 
+                                 decoding="async" 
+                                 class="result-img">
+                            <div class="result-badge" data-i18n="results.c2_badge">+6 kg Lean Muscle | 16 Weeks</div>
+                        </div>
+                        <div class="transform-body">
+                            <div class="client-meta">
+                                <h4 data-i18n="results.c2_name">Jason K. (29, Financial Analyst)</h4>
+                                <div class="rating-stars">
+                                    <svg class="svg-icon star"><use href="#icon-star"></use></svg>
+                                    <svg class="svg-icon star"><use href="#icon-star"></use></svg>
+                                    <svg class="svg-icon star"><use href="#icon-star"></use></svg>
+                                    <svg class="svg-icon star"><use href="#icon-star"></use></svg>
+                                    <svg class="svg-icon star"><use href="#icon-star"></use></svg>
+                                </div>
+                            </div>
+                            <p class="client-quote" data-i18n="results.c2_quote">"I had lifted weights for 3 years without seeing any real muscle growth. Under Alex's progressive overload protocol, my deadlift shot up by 40kg and my posture completely transformed."</p>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- App Mockup Strip -->
+                <div class="app-feature-strip">
+                    <div class="app-feature-content">
+                        <h3 data-i18n="results.app_title">Everything Managed Inside Your Pocket</h3>
+                        <p data-i18n="results.app_desc">Track your workouts, log weights, record lift videos for review, and message Coach Alex anytime in our streamlined mobile client portal.</p>
+                        <div class="guarantee-box">
+                            <svg class="svg-icon guarantee-icon"><use href="#icon-shield"></use></svg>
+                            <div>
+                                <strong data-i18n="results.guarantee_title">100% Money-Back Transformation Guarantee</strong>
+                                <span data-i18n="results.guarantee_desc">Follow 85% of your customized roadmap for 90 days. If you don't look and feel noticeably leaner and stronger, get a full refund.</span>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="app-feature-img">
+                        <img src="assets/images/workout-app.webp" 
+                             alt="PulseFit mobile workout and nutrition tracking app dashboard" 
+                             width="450" 
+                             height="300" 
+                             loading="lazy" 
+                             decoding="async" 
+                             class="rounded-img">
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- SECTION 5: LEAD QUALIFICATION & APPLICATION FORM -->
+        <section class="apply-section" id="apply">
+            <div class="container apply-grid">
+                <div class="apply-info">
+                    <span class="section-tag" data-i18n="form.tag">Take Action</span>
+                    <h2 class="section-title" data-i18n="form.title">Apply for 1-on-1 Private Coaching</h2>
+                    <p class="section-desc" data-i18n="form.desc">
+                        Because Coach Alex works closely with every athlete, client intake is strictly capped at 25 individuals to maintain world-class coaching quality.
+                    </p>
+
+                    <div class="process-steps">
+                        <div class="step-row">
+                            <div class="step-num">1</div>
+                            <div>
+                                <h4 data-i18n="form.step1_title">Submit Your Assessment</h4>
+                                <p data-i18n="form.step1_desc">Fill out the quick 60-second questionnaire with your background and goals.</p>
+                            </div>
+                        </div>
+                        <div class="step-row">
+                            <div class="step-num">2</div>
+                            <div>
+                                <h4 data-i18n="form.step2_title">15-Min Strategy Call</h4>
+                                <p data-i18n="form.step2_desc">Alex personally reviews your profile and hops on a quick call to audit your roadmap.</p>
+                            </div>
+                        </div>
+                        <div class="step-row">
+                            <div class="step-num">3</div>
+                            <div>
+                                <h4 data-i18n="form.step3_title">Immediate Kickoff</h4>
+                                <p data-i18n="form.step3_desc">Receive your custom nutrition targets and workout schedule within 24 hours.</p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="apply-form-card">
+                    <h3 class="form-title" data-i18n="form.card_title">Client Qualification Form</h3>
+                    <p class="form-subtitle" data-i18n="form.card_subtitle">Find out if you qualify for the 90-Day Physique Program.</p>
+
+                    <form id="applyForm" class="lead-form" onsubmit="handleApplySubmit(event)">
+                        <div class="form-group">
+                            <label for="fullName" data-i18n="form.name_label">Full Name *</label>
+                            <input type="text" id="fullName" name="name" placeholder="e.g. Alex Morgan" required autocomplete="name">
+                        </div>
+
+                        <div class="form-row">
+                            <div class="form-group">
+                                <label for="phone" data-i18n="form.phone_label">WhatsApp / Phone *</label>
+                                <input type="tel" id="phone" name="phone" placeholder="+1 (555) 000-0000" required autocomplete="tel">
+                            </div>
+                            <div class="form-group">
+                                <label for="email" data-i18n="form.email_label">Email Address</label>
+                                <input type="email" id="email" name="email" placeholder="alex@example.com" autocomplete="email">
+                            </div>
+                        </div>
+
+                        <div class="form-group">
+                            <label for="goal" data-i18n="form.goal_label">What is your #1 primary fitness goal?</label>
+                            <select id="goal" name="goal">
+                                <option value="fatloss" data-i18n="form.goal_opt1">Drop Fat & Reveal Definition (Lean Physique)</option>
+                                <option value="muscle" data-i18n="form.goal_opt2">Build Significant Muscle & Strength</option>
+                                <option value="recomp" data-i18n="form.goal_opt3">Body Recomposition (Lose Fat + Build Muscle)</option>
+                                <option value="longevity" data-i18n="form.goal_opt4">Energy, Posture & Athletic Longevity</option>
+                            </select>
+                        </div>
+
+                        <div class="form-group">
+                            <label for="level" data-i18n="form.level_label">Current Training Experience</label>
+                            <select id="level" name="level">
+                                <option value="beginner" data-i18n="form.level_opt1">Beginner (0 - 1 year of consistent lifting)</option>
+                                <option value="intermediate" data-i18n="form.level_opt2">Intermediate (1 - 3 years of training)</option>
+                                <option value="advanced" data-i18n="form.level_opt3">Advanced (3+ years, stuck on plateau)</option>
+                            </select>
+                        </div>
+
+                        <button type="submit" class="btn btn-primary btn-block btn-lg" id="applyBtn">
+                            <span data-i18n="form.btn_submit">Submit Application & Lock Spot</span>
+                            <svg class="svg-icon"><use href="#icon-arrow-right"></use></svg>
+                        </button>
+
+                        <div class="form-privacy">
+                            <svg class="svg-icon"><use href="#icon-shield"></use></svg>
+                            <span data-i18n="form.privacy">Zero spam. Direct review by Coach Alex within 24 hours.</span>
+                        </div>
+
+                        <div id="formFeedback" class="form-feedback" style="display: none;"></div>
+                    </form>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <!-- Footer -->
+    <footer class="site-footer">
+        <div class="container footer-container">
+            <div class="footer-brand">
+                <div class="logo-text">
+                    <span class="logo-title">PULSEFIT</span>
+                    <span class="logo-tag" data-i18n="nav.logo_tag">Elite Performance Coaching</span>
+                </div>
+                <p data-i18n="footer.desc">Empowering busy individuals with high-yield strength, flexible nutrition, and lasting vitality.</p>
+            </div>
+
+            <div class="footer-links">
+                <a href="#hero" data-i18n="footer.home">Home</a>
+                <a href="#about" data-i18n="nav.coach">Coach Bio</a>
+                <a href="#program" data-i18n="nav.methodology">Methodology</a>
+                <a href="#results" data-i18n="nav.results">Transformations</a>
+                <a href="#apply" data-i18n="nav.cta">Apply Now</a>
+            </div>
+
+            <div class="footer-back-portfolio">
+                <a href="../../index.html" class="portfolio-back-pill" data-i18n="footer.back_portfolio">
+                    &larr; Back to Youssef's Portfolio
+                </a>
+            </div>
+        </div>
+        <div class="footer-bottom">
+            <div class="container">
+                <p data-i18n="footer.copy">&copy; 2026 PulseFit Coaching. Demo crafted for freelance showcase. All rights reserved.</p>
+            </div>
+        </div>
+    </footer>
+
+    <!-- Deferred Non-blocking JavaScript -->
+    <script src="script.js" defer></script>
+</body>
+</html>
