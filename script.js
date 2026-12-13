@@ -16,10 +16,14 @@ document.addEventListener('DOMContentLoaded', function() {
    ========================================================================== */
 function initThemeManager() {
     const themeToggleBtn = document.getElementById('theme-toggle');
+    const themeColorMeta = document.querySelector('meta[name="theme-color"]');
     const updateIcon = (isDark) => {
         const useEl = themeToggleBtn ? themeToggleBtn.querySelector('use') : null;
         if (useEl) {
             useEl.setAttribute('href', isDark ? '#icon-sun' : '#icon-moon');
+        }
+        if (themeColorMeta) {
+            themeColorMeta.setAttribute('content', isDark ? '#060a14' : '#f4f7fc');
         }
     };
 
@@ -401,11 +405,12 @@ function updateCollapsibleButtonsState(lang) {
     const projectsHidden = document.getElementById('projects-hidden');
     const projectsBtn = document.getElementById('projects-toggle-btn');
     if (projectsHidden && projectsBtn) {
-        const isOpen = projectsHidden.style.display === 'flex' || projectsHidden.style.display === 'block';
+        const isOpen = projectsHidden.classList.contains('is-expanded');
         const label = isOpen 
             ? (isAr ? 'عرض مشاريع أقل' : 'Show Less Projects')
             : (isAr ? 'عرض المزيد من المشاريع' : 'Show More Projects');
         const iconName = isOpen ? 'chevron-up' : 'chevron-down';
+        projectsBtn.setAttribute('aria-expanded', String(isOpen));
         projectsBtn.innerHTML = `<svg class="svg-icon"><use href="#icon-${iconName}"></use></svg> <span>${label}</span>`;
     }
 
@@ -413,11 +418,12 @@ function updateCollapsibleButtonsState(lang) {
     const certsHidden = document.getElementById('certs-hidden');
     const certsBtn = document.getElementById('certs-toggle-btn');
     if (certsHidden && certsBtn) {
-        const isOpen = certsHidden.style.display === 'grid' || certsHidden.style.display === 'block';
+        const isOpen = certsHidden.classList.contains('is-expanded');
         const label = isOpen 
             ? (isAr ? 'عرض شهادات أقل' : 'Show Less Certifications')
             : (isAr ? 'عرض المزيد من الشهادات' : 'Show More Certifications');
         const iconName = isOpen ? 'chevron-up' : 'chevron-down';
+        certsBtn.setAttribute('aria-expanded', String(isOpen));
         certsBtn.innerHTML = `<svg class="svg-icon"><use href="#icon-${iconName}"></use></svg> <span>${label}</span>`;
     }
 }
@@ -437,26 +443,37 @@ function initLightboxManager() {
 
     let currentGallery = [];
     let currentIndex = 0;
+    let lastFocusedElement = null;
+
+    function bindGalleryTriggers(elements, imagesList) {
+        elements.forEach((el, idx) => {
+            const img = el.tagName.toLowerCase() === 'img' ? el : el.querySelector('img');
+            const trigger = el.closest('.carousel-slide') || el;
+            if (img && img.alt && !trigger.getAttribute('aria-label')) {
+                trigger.setAttribute('aria-label', img.alt);
+            }
+            trigger.addEventListener('click', (e) => {
+                if (e.target.tagName.toLowerCase() === 'a') return;
+                openLightbox(imagesList, idx);
+            });
+            trigger.addEventListener('keydown', (e) => {
+                if (e.key === 'Enter' || e.key === ' ') {
+                    e.preventDefault();
+                    openLightbox(imagesList, idx);
+                }
+            });
+        });
+    }
 
     // 1. UltraTube Gallery Group
     const ultratubeSlides = document.querySelectorAll('.ultratube-carousel:not(.monster-gallery) .carousel-slide img');
     const ultratubeImgs = Array.from(ultratubeSlides).map(img => img.src);
-
-    ultratubeSlides.forEach((img, idx) => {
-        img.addEventListener('click', () => {
-            openLightbox(ultratubeImgs, idx);
-        });
-    });
+    bindGalleryTriggers(ultratubeSlides, ultratubeImgs);
 
     // 2. Monster Wrangler Gallery Group
     const monsterSlides = document.querySelectorAll('.monster-gallery .carousel-slide img');
     const monsterImgs = Array.from(monsterSlides).map(img => img.src);
-
-    monsterSlides.forEach((img, idx) => {
-        img.addEventListener('click', () => {
-            openLightbox(monsterImgs, idx);
-        });
-    });
+    bindGalleryTriggers(monsterSlides, monsterImgs);
 
     // 3. Verified Certifications Gallery Group (All 6 Certifications)
     const certWrappers = document.querySelectorAll('.cert-img-wrapper');
@@ -464,27 +481,28 @@ function initLightboxManager() {
         const img = wrapper.querySelector('img');
         return img ? img.src : '';
     }).filter(src => src !== '');
-
-    certWrappers.forEach((wrapper, idx) => {
-        wrapper.addEventListener('click', (e) => {
-            // Avoid triggering if clicking any nested link
-            if (e.target.tagName.toLowerCase() === 'a') return;
-            openLightbox(certImgs, idx);
-        });
-    });
+    bindGalleryTriggers(certWrappers, certImgs);
 
     function openLightbox(imagesList, index) {
         if (!imagesList || imagesList.length === 0) return;
+        lastFocusedElement = document.activeElement;
         currentGallery = imagesList;
         currentIndex = index;
         updateModalContent();
         modal.classList.add('active');
         document.body.style.overflow = 'hidden';
+        if (closeBtn) {
+            closeBtn.focus({ preventScroll: true });
+        }
     }
 
     function closeLightbox() {
         modal.classList.remove('active');
         document.body.style.overflow = '';
+        if (lastFocusedElement && typeof lastFocusedElement.focus === 'function') {
+            lastFocusedElement.focus({ preventScroll: true });
+            lastFocusedElement = null;
+        }
     }
 
     function updateModalContent() {
@@ -532,7 +550,7 @@ function initCollapsibleSections() {
         const btn = document.getElementById(btnId);
         if (!hiddenEl || !btn) return;
 
-        const isHidden = hiddenEl.style.display === 'none' || hiddenEl.style.display === '';
+        const isHidden = !hiddenEl.classList.contains('is-expanded');
         const currentLang = document.documentElement.lang || 'en';
         const isAr = (currentLang === 'ar');
 
@@ -551,10 +569,12 @@ function initCollapsibleSections() {
             if (typeof window.prefetchHiddenContainer === 'function') {
                 window.prefetchHiddenContainer(hiddenId);
             }
-            hiddenEl.style.display = (hiddenId === 'projects-hidden') ? 'flex' : 'grid';
+            hiddenEl.classList.add('is-expanded');
+            btn.setAttribute('aria-expanded', 'true');
             btn.innerHTML = `<svg class="svg-icon"><use href="#icon-chevron-up"></use></svg> <span>${dynamicLess}</span>`;
         } else {
-            hiddenEl.style.display = 'none';
+            hiddenEl.classList.remove('is-expanded');
+            btn.setAttribute('aria-expanded', 'false');
             btn.innerHTML = `<svg class="svg-icon"><use href="#icon-chevron-down"></use></svg> <span>${dynamicMore}</span>`;
         }
     };
@@ -564,6 +584,10 @@ function initCollapsibleSections() {
    COVER PORTRAIT 3D MOUSE TILT EFFECT
    ========================================================================== */
 function initProfileImageTilt() {
+    if (window.matchMedia && window.matchMedia('(prefers-reduced-motion: reduce)').matches) {
+        return;
+    }
+
     const profileContainer = document.querySelector('.profile-image-container');
     const profileImage = document.querySelector('.profile-image');
 

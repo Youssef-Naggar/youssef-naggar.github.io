@@ -5,6 +5,25 @@
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>Youssef Naggar - AI Engineer Portfolio</title>
     <meta name="description" content="Portfolio of Youssef Naggar, 4th-Year AI Engineering Student at Cairo University, Ex-NBE & CIB Intern. Specializing in Deep Learning, Scalable ML Pipelines, and RAG Systems.">
+    <meta name="theme-color" content="#060a14">
+    <link rel="canonical" href="https://youssef-naggar.is-a.dev/">
+
+    <!-- Open Graph / Social Preview -->
+    <meta property="og:type" content="website">
+    <meta property="og:url" content="https://youssef-naggar.is-a.dev/">
+    <meta property="og:title" content="Youssef Naggar - AI Engineer Portfolio">
+    <meta property="og:description" content="Portfolio of Youssef Naggar, 4th-Year AI Engineering Student at Cairo University, Ex-NBE & CIB Intern. Specializing in Deep Learning, Scalable ML Pipelines, and RAG Systems.">
+    <meta property="og:image" content="https://youssef-naggar.is-a.dev/assets/og-preview.png">
+    <meta property="og:image:width" content="1200">
+    <meta property="og:image:height" content="630">
+    <meta property="og:image:alt" content="Youssef Naggar - AI Engineer Portfolio">
+
+    <!-- Twitter Card -->
+    <meta name="twitter:card" content="summary_large_image">
+    <meta name="twitter:title" content="Youssef Naggar - AI Engineer Portfolio">
+    <meta name="twitter:description" content="Portfolio of Youssef Naggar, 4th-Year AI Engineering Student at Cairo University, Ex-NBE & CIB Intern. Specializing in Deep Learning, Scalable ML Pipelines, and RAG Systems.">
+    <meta name="twitter:image" content="https://youssef-naggar.is-a.dev/assets/og-preview.png">
+
     <!-- Favicon -->
     <link rel="icon" type="image/svg+xml" href="assets/icons/favicon.svg">
 
@@ -184,7 +203,7 @@
                 <p class="about-bio" data-i18n="about.bio1">
                     I am a Senior AI student at Cairo University (Faculty of Computers and Artificial Intelligence) specializing in building scalable ML pipelines and production RAG systems. Experienced in corporate infrastructure through NBE and CIB internships, I am focused on moving generative AI and deep learning architectures to production.
                 </p>
-                <p class="about-bio" style="margin-top: 1.2rem;" data-i18n="about.bio2">
+                <p class="about-bio about-bio-secondary" data-i18n="about.bio2">
                     I empower small businesses and entrepreneurs to scale by analyzing their data to build the exact automation or ML pipeline, translating corporate infrastructure experience into resilient business solutions that fit their needs.
                 </p>
 
@@ -296,8 +315,8 @@
                     </span>
                 </div>
                 <div class="education-metrics">
-                    <span class="metric-badge" data-i18n-html="education.badge_gpa"><svg class="svg-icon"><use href="#icon-bolt"></use></svg> GPA: 3.58 / 4.0 - Excellent</span>
-                    <span class="metric-badge" data-i18n-html="education.badge_rank"><svg class="svg-icon"><use href="#icon-award"></use></svg> Ranked Top 10 in Cohort</span>
+                    <span class="metric-badge metric-badge-highlight" data-i18n-html="education.badge_gpa"><svg class="svg-icon"><use href="#icon-bolt"></use></svg> GPA: 3.58 / 4.0 - Excellent</span>
+                    <span class="metric-badge metric-badge-highlight" data-i18n-html="education.badge_rank"><svg class="svg-icon"><use href="#icon-award"></use></svg> Ranked Top 10 in Cohort</span>
                     <span class="metric-badge" data-i18n-html="education.badge_major"><svg class="svg-icon"><use href="#icon-microchip"></use></svg> AI Major</span>
                 </div>
             </div>
@@ -364,7 +383,7 @@
                                     Email Fraud Detection Pipeline
                                 </a>
                             </h3>
-                            <span style="color: var(--theme-primary); font-size: 0.9rem; font-weight: 600;" data-i18n="projects.p1_subtitle">Tri-Stream Stacking Ensemble + Deep Autoencoder</span>
+                            <span class="project-subtitle" data-i18n="projects.p1_subtitle">Tri-Stream Stacking Ensemble + Deep Autoencoder</span>
                         </div>
                         <span class="project-badge" data-i18n="projects.p1_badge">F2: 0.8842 | 90.5% Recall | ROC-AUC: 0.999</span>
                     </div>
@@ -409,7 +428,7 @@
                                     Weather Wizard 3000
                                 </a>
                             </h3>
-                            <span style="color: var(--theme-primary); font-size: 0.9rem; font-weight: 600;" data-i18n="projects.p2_subtitle">Vectorless RAG + LiteLLM Multi-Modal Engine</span>
+                            <span class="project-subtitle" data-i18n="projects.p2_subtitle">Vectorless RAG + LiteLLM Multi-Modal Engine</span>
                         </div>
                         <span class="project-badge" data-i18n="projects.p2_badge">LiteLLM + Vectorless RAG</span>
                     </div>
@@ -452,7 +471,7 @@
                                     LeafLens: AI Agricultural Disease Diagnosis
                                 </a>
                             </h3>
-                            <span style="color: var(--theme-primary); font-size: 0.9rem; font-weight: 600;" data-i18n="projects.p8_subtitle">EfficientNet-B3 CNN + Streamlit Diagnostic Dashboard</span>
+                            <span class="project-subtitle" data-i18n="projects.p8_subtitle">EfficientNet-B3 CNN + Streamlit Diagnostic Dashboard</span>
                         </div>
                         <span class="project-badge" data-i18n="projects.p8_badge">38 Disease Classes | 14 Crops | EfficientNet-B3</span>
                     </div>
@@ -483,7 +502,7 @@
                         <a href="https://github.com/Youssef-Amgad-Elkhatib/LeafLens" target="_blank">
                             <svg class="svg-icon"><use href="#icon-github"></use></svg> <span data-i18n="projects.view_github">View GitHub Repository</span>
                         </a>
-                        <a href="https://leaflensai.streamlit.app/?embed_options=light_theme" target="_blank">
+                        <a href="https://leaflensai.streamlit.app/?embed_options=light_theme" target="_blank" rel="noopener noreferrer" class="project-demo-btn">
                             <svg class="svg-icon"><use href="#icon-arrow-up-right-from-square"></use></svg> <span data-i18n="projects.view_demo">Live Streamlit Demo</span>
                         </a>
                     </div>
@@ -498,7 +517,7 @@
                                     Dog Breed Classifier (ConvNeXt-V2)
                                 </a>
                             </h3>
-                            <span style="color: var(--theme-primary); font-size: 0.9rem; font-weight: 600;" data-i18n="projects.p3_subtitle">Computer Vision Fine-Tuning Pipeline</span>
+                            <span class="project-subtitle" data-i18n="projects.p3_subtitle">Computer Vision Fine-Tuning Pipeline</span>
                         </div>
                         <span class="project-badge" data-i18n="projects.p3_badge">90.5% Test Accuracy (120 Breeds)</span>
                     </div>
@@ -531,7 +550,7 @@
                 </article>
 
                 <!-- Hidden Projects Container for Show More / Show Less -->
-                <div id="projects-hidden" style="display: none; flex-direction: column; gap: 3rem;">
+                <div id="projects-hidden" class="projects-stack collapsible-panel">
 
                     <!-- Project 4: MicroGrad (Custom Neural Network Engine) -->
                     <article class="project-card">
@@ -542,7 +561,7 @@
                                         MicroGrad - Custom Neural Network Engine
                                     </a>
                                 </h3>
-                                <span style="color: var(--theme-primary); font-size: 0.9rem; font-weight: 600;" data-i18n="projects.p4_subtitle">Vectorized Backpropagation Engine + GPU Acceleration</span>
+                                <span class="project-subtitle" data-i18n="projects.p4_subtitle">Vectorized Backpropagation Engine + GPU Acceleration</span>
                             </div>
                             <span class="project-badge" data-i18n="projects.p4_badge">84% EMNIST Match (CuPy GPU)</span>
                         </div>
@@ -583,38 +602,38 @@
                                         UltraTube - Asynchronous TUI Media Downloader
                                     </a>
                                 </h3>
-                                <span style="color: var(--theme-primary); font-size: 0.9rem; font-weight: 600;" data-i18n="projects.p5_subtitle">Textual Terminal UI + Pytest Suite</span>
+                                <span class="project-subtitle" data-i18n="projects.p5_subtitle">Textual Terminal UI + Pytest Suite</span>
                             </div>
                             <span class="project-badge" data-i18n="projects.p5_badge">Textual TUI + AsyncIO</span>
                         </div>
 
                         <!-- Carousel Visual Container (Click image to open fullscreen gallery modal) -->
                         <div class="ultratube-carousel">
-                            <div class="carousel-slide">
+                            <div class="carousel-slide" tabindex="0" role="button">
                                 <img src="assets/ultratube images/ultratube-1.webp" alt="UltraTube Screenshot 1" width="280" height="180" loading="lazy" decoding="async">
                             </div>
-                            <div class="carousel-slide">
+                            <div class="carousel-slide" tabindex="0" role="button">
                                 <img src="assets/ultratube images/ultratube-2.webp" alt="UltraTube Screenshot 2" width="280" height="180" loading="lazy" decoding="async">
                             </div>
-                            <div class="carousel-slide">
+                            <div class="carousel-slide" tabindex="0" role="button">
                                 <img src="assets/ultratube images/ultratube-3.webp" alt="UltraTube Screenshot 3" width="280" height="180" loading="lazy" decoding="async">
                             </div>
-                            <div class="carousel-slide">
+                            <div class="carousel-slide" tabindex="0" role="button">
                                 <img src="assets/ultratube images/ultratube-4.webp" alt="UltraTube Screenshot 4" width="280" height="180" loading="lazy" decoding="async">
                             </div>
-                            <div class="carousel-slide">
+                            <div class="carousel-slide" tabindex="0" role="button">
                                 <img src="assets/ultratube images/ultratube-5.webp" alt="UltraTube Screenshot 5" width="280" height="180" loading="lazy" decoding="async">
                             </div>
-                            <div class="carousel-slide">
+                            <div class="carousel-slide" tabindex="0" role="button">
                                 <img src="assets/ultratube images/ultratube-6.webp" alt="UltraTube Screenshot 6" width="280" height="180" loading="lazy" decoding="async">
                             </div>
-                            <div class="carousel-slide">
+                            <div class="carousel-slide" tabindex="0" role="button">
                                 <img src="assets/ultratube images/ultratube-7.webp" alt="UltraTube Screenshot 7" width="280" height="180" loading="lazy" decoding="async">
                             </div>
-                            <div class="carousel-slide">
+                            <div class="carousel-slide" tabindex="0" role="button">
                                 <img src="assets/ultratube images/ultratube-8.webp" alt="UltraTube Screenshot 8" width="280" height="180" loading="lazy" decoding="async">
                             </div>
-                            <div class="carousel-slide">
+                            <div class="carousel-slide" tabindex="0" role="button">
                                 <img src="assets/ultratube images/ultratube-9.webp" alt="UltraTube Screenshot 9" width="280" height="180" loading="lazy" decoding="async">
                             </div>
                         </div>
@@ -647,7 +666,7 @@
                                         Wordle Combination Finder
                                     </a>
                                 </h3>
-                                <span style="color: var(--theme-primary); font-size: 0.9rem; font-weight: 600;" data-i18n="projects.p6_subtitle">Information Gain Optimization Algorithm</span>
+                                <span class="project-subtitle" data-i18n="projects.p6_subtitle">Information Gain Optimization Algorithm</span>
                             </div>
                             <span class="project-badge" data-i18n="projects.p6_badge">+8% Heuristic Superiority</span>
                         </div>
@@ -682,16 +701,16 @@
                                         Monster Wrangler Game
                                     </a>
                                 </h3>
-                                <span style="color: var(--theme-primary); font-size: 0.9rem; font-weight: 600;" data-i18n="projects.p7_subtitle">2D Arcade Game Engine</span>
+                                <span class="project-subtitle" data-i18n="projects.p7_subtitle">2D Arcade Game Engine</span>
                             </div>
                             <span class="project-badge" data-i18n="projects.p7_badge">Pygame OOP</span>
                         </div>
                         <!-- Carousel Visual Container (Same Layout as UltraTube) -->
                         <div class="ultratube-carousel monster-gallery">
-                            <div class="carousel-slide">
+                            <div class="carousel-slide" tabindex="0" role="button">
                                 <img src="assets/Monster wrangler/Monster Wrangler image 1.webp" alt="Monster Wrangler Screenshot 1" width="280" height="180" loading="lazy" decoding="async">
                             </div>
-                            <div class="carousel-slide">
+                            <div class="carousel-slide" tabindex="0" role="button">
                                 <img src="assets/Monster wrangler/Monster Wrangler image 2.webp" alt="Monster Wrangler Screenshot 2" width="280" height="180" loading="lazy" decoding="async">
                             </div>
                         </div>
@@ -714,7 +733,7 @@
 
                 <!-- Projects Toggle Button -->
                 <div class="read-more-wrapper">
-                    <button class="read-more-btn" id="projects-toggle-btn" onclick="toggleSection('projects-hidden', 'projects-toggle-btn', 'Show More Projects', 'Show Less Projects')">
+                    <button type="button" class="read-more-btn" id="projects-toggle-btn" aria-expanded="false" aria-controls="projects-hidden" onclick="toggleSection('projects-hidden', 'projects-toggle-btn', 'Show More Projects', 'Show Less Projects')">
                         <svg class="svg-icon"><use href="#icon-chevron-down"></use></svg> <span data-i18n="projects.btn_more">Show More Projects</span>
                     </button>
                 </div>
@@ -729,7 +748,7 @@
             <div class="certs-grid">
                 <!-- Cert 1 -->
                 <article class="cert-card">
-                    <div class="cert-img-wrapper" data-cert-index="0" title="Click to view certificate">
+                    <div class="cert-img-wrapper" tabindex="0" role="button" data-cert-index="0" title="Click to view certificate">
                         <img src="assets/certificate images/Advanced MCP.webp" alt="Anthropic MCP Advanced Certificate" width="340" height="180" loading="lazy" decoding="async">
                         <div class="cert-zoom-hint"><svg class="svg-icon"><use href="#icon-magnifying-glass-plus"></use></svg></div>
                     </div>
@@ -745,7 +764,7 @@
 
                 <!-- Cert 2 -->
                 <article class="cert-card">
-                    <div class="cert-img-wrapper" data-cert-index="1" title="Click to view certificate">
+                    <div class="cert-img-wrapper" tabindex="0" role="button" data-cert-index="1" title="Click to view certificate">
                         <img src="assets/certificate images/Intro to MCP.webp" alt="Anthropic Intro to MCP Certificate" width="340" height="180" loading="lazy" decoding="async">
                         <div class="cert-zoom-hint"><svg class="svg-icon"><use href="#icon-magnifying-glass-plus"></use></svg></div>
                     </div>
@@ -761,7 +780,7 @@
 
                 <!-- Cert 3 -->
                 <article class="cert-card">
-                    <div class="cert-img-wrapper" data-cert-index="2" title="Click to view certificate">
+                    <div class="cert-img-wrapper" tabindex="0" role="button" data-cert-index="2" title="Click to view certificate">
                         <img src="assets/certificate images/nvidia RAG.webp" alt="NVIDIA RAG Certificate" width="340" height="180" loading="lazy" decoding="async">
                         <div class="cert-zoom-hint"><svg class="svg-icon"><use href="#icon-magnifying-glass-plus"></use></svg></div>
                     </div>
@@ -777,10 +796,10 @@
             </div>
 
             <!-- Hidden Certifications Container for Show More / Show Less -->
-            <div id="certs-hidden" style="display: none; grid-template-columns: repeat(auto-fit, minmax(340px, 1fr)); gap: 1.5rem; margin-top: 1.5rem;">
+            <div id="certs-hidden" class="certs-grid certs-hidden-grid collapsible-panel">
                 <!-- Cert 4 -->
                 <article class="cert-card">
-                    <div class="cert-img-wrapper" data-cert-index="3" title="Click to view certificate">
+                    <div class="cert-img-wrapper" tabindex="0" role="button" data-cert-index="3" title="Click to view certificate">
                         <img src="assets/certificate images/IBM Data Science.webp" alt="IBM Data Science Certificate" width="340" height="180" loading="lazy" decoding="async">
                         <div class="cert-zoom-hint"><svg class="svg-icon"><use href="#icon-magnifying-glass-plus"></use></svg></div>
                     </div>
@@ -796,7 +815,7 @@
 
                 <!-- Cert 5 -->
                 <article class="cert-card">
-                    <div class="cert-img-wrapper" data-cert-index="4" title="Click to view certificate">
+                    <div class="cert-img-wrapper" tabindex="0" role="button" data-cert-index="4" title="Click to view certificate">
                         <img src="assets/certificate images/CS50 SQL.webp" alt="Harvard CS50 SQL Certificate" width="340" height="180" loading="lazy" decoding="async">
                         <div class="cert-zoom-hint"><svg class="svg-icon"><use href="#icon-magnifying-glass-plus"></use></svg></div>
                     </div>
@@ -812,7 +831,7 @@
 
                 <!-- Cert 6 -->
                 <article class="cert-card">
-                    <div class="cert-img-wrapper" data-cert-index="5" title="Click to view certificate">
+                    <div class="cert-img-wrapper" tabindex="0" role="button" data-cert-index="5" title="Click to view certificate">
                         <img src="assets/certificate images/Imperial Math.webp" alt="Imperial College Math Certificate" width="340" height="180" loading="lazy" decoding="async">
                         <div class="cert-zoom-hint"><svg class="svg-icon"><use href="#icon-magnifying-glass-plus"></use></svg></div>
                     </div>
@@ -829,7 +848,7 @@
 
             <!-- Certs Toggle Button -->
             <div class="read-more-wrapper">
-                <button class="read-more-btn" id="certs-toggle-btn" onclick="toggleSection('certs-hidden', 'certs-toggle-btn', 'Show More Certifications', 'Show Less Certifications')">
+                <button type="button" class="read-more-btn" id="certs-toggle-btn" aria-expanded="false" aria-controls="certs-hidden" onclick="toggleSection('certs-hidden', 'certs-toggle-btn', 'Show More Certifications', 'Show Less Certifications')">
                     <svg class="svg-icon"><use href="#icon-chevron-down"></use></svg> <span data-i18n="certs.btn_more">Show More Certifications</span>
                 </button>
             </div>
@@ -860,7 +879,7 @@
                         <svg class="svg-icon"><use href="#icon-whatsapp"></use></svg>
                     </div>
                     <div class="contact-card-content">
-                        <span class="contact-card-label" style="color: #25d366;" data-i18n="contact.whatsapp_label">WhatsApp</span>
+                        <span class="contact-card-label whatsapp-label" data-i18n="contact.whatsapp_label">WhatsApp</span>
                         <span class="contact-card-value phone-val" dir="ltr"><bdi>+20 106 207 0781</bdi></span>
                     </div>
                     <div class="contact-card-arrow">
@@ -925,14 +944,14 @@
 
 
     <!-- Image Lightbox / Gallery Modal (Fullscreen Enlarged View + Prev/Next Controls) -->
-    <div class="lightbox-modal" id="lightboxModal" aria-modal="true" role="dialog">
+    <div class="lightbox-modal" id="lightboxModal" aria-modal="true" role="dialog" aria-label="Image Gallery">
         <div class="lightbox-container">
-            <button class="lightbox-close-btn" id="lightboxClose" aria-label="Close Gallery">&times;</button>
-            <button class="lightbox-nav-btn lightbox-prev-btn" id="lightboxPrev" aria-label="Previous Image">
+            <button type="button" class="lightbox-close-btn" id="lightboxClose" aria-label="Close Gallery">&times;</button>
+            <button type="button" class="lightbox-nav-btn lightbox-prev-btn" id="lightboxPrev" aria-label="Previous Image">
                 <svg class="svg-icon"><use href="#icon-chevron-left"></use></svg>
             </button>
             <img src="" alt="Enlarged Preview" class="lightbox-image" id="lightboxImg">
-            <button class="lightbox-nav-btn lightbox-next-btn" id="lightboxNext" aria-label="Next Image">
+            <button type="button" class="lightbox-nav-btn lightbox-next-btn" id="lightboxNext" aria-label="Next Image">
                 <svg class="svg-icon"><use href="#icon-chevron-right"></use></svg>
             </button>
             <div class="lightbox-counter" id="lightboxCounter">1 / 1</div>
@@ -940,13 +959,13 @@
     </div>
 
     <!-- Floating Language Toggle Button -->
-    <button class="lang-toggle" id="lang-toggle" aria-label="Switch Language" title="تغيير اللغة إلى العربية">
+    <button type="button" class="lang-toggle" id="lang-toggle" aria-label="Switch Language" title="تغيير اللغة إلى العربية">
         <svg class="svg-icon"><use href="#icon-language"></use></svg>
         <span class="lang-toggle-text">عربي</span>
     </button>
 
     <!-- Floating Theme Toggle Button -->
-    <button class="theme-toggle" id="theme-toggle" aria-label="Toggle Light and Dark Mode">
+    <button type="button" class="theme-toggle" id="theme-toggle" aria-label="Toggle Light and Dark Mode">
         <svg class="svg-icon"><use href="#icon-sun"></use></svg>
     </button>
 
